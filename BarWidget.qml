@@ -167,12 +167,12 @@ BarWidget {
     }
     active: root.pickerBusy
     tooltipText: root.pickerBusy
-      ? "正在取色…\n点击颜色完成，按 Esc 取消"
+      ? "Picking color…\nClick a pixel to copy, Esc to cancel"
       : root.pickerError !== ""
-        ? "取色失败：" + root.pickerError + "\n左键重试 · 右键选择格式"
-        : "取色器 · " + root.formatLabel(root.activeFormat)
-          + "\n左键取色 · 右键选择格式"
-          + (root.lastColor !== "" ? "\n上次复制：" + root.lastColor : "")
+        ? "Color pick failed: " + root.pickerError + "\nLeft-click to retry · Right-click for format"
+        : "Color Picker · " + root.formatLabel(root.activeFormat)
+          + "\nLeft-click to pick · Right-click for format"
+          + (root.lastColor !== "" ? "\nLast copied: " + root.lastColor : "")
 
     onPressed: function(buttonCode) {
       if (buttonCode === Qt.RightButton) root.togglePanel()

@@ -185,7 +185,8 @@ Panel {
 
         Text {
           width: parent.width
-          text: "复制颜色格式"
+          textFormat: Text.PlainText
+          text: "Copy color format"
           color: root.foreground
           font.family: root.fontFamily
           font.pixelSize: Commons.Style.font.caption
